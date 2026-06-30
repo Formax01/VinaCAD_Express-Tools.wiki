@@ -9,7 +9,7 @@ Các nhà phát triển có thể tạo Pull Request để phát triển các ch
 3/ Cách sử dụng source Code và điều khoản các Pull Request được merge vào nhánh phát triển
 
 Trong Solution Configurations dùng chọn V2026 để build code, dùng c# net 8.0
-Pull Request mục đích để sửa lỗi các tính năng hiện có hoặc tính năng mới hữu ích để phục vụ miễn phí cho cộng đồng. Coding cần tuân thủ mô hình MVVM và coding convention như sau:
+ .Pull Request mục đích để sửa lỗi các tính năng hiện có hoặc tính năng mới hữu ích để phục vụ miễn phí cho cộng đồng. Coding cần tuân thủ mô hình MVVM và coding convention như sau:
 + Project .Model (chỉ chứa property phục vụ cho .ViewModel hiện thị lên View, không liên quan đến VinaCAD)
 + Project .View
 + Project .ViewModel (hạn chế xử lý logic ở đây)
